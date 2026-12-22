@@ -1,0 +1,15 @@
+{
+  "name": "widgetjoy",
+  "owner": {
+    "name": "Widgetjoy",
+    "url": "https://widgetjoy.com"
+  },
+  "description": "Widgetjoy's plugin for Claude Code and Codex.",
+  "plugins": [
+    {
+      "name": "widgetjoy",
+      "source": "./",
+      "description": "Build, style and publish free website widgets on your own sites from your AI agent: the Widgetjoy skill, with its MCP server connected."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "widgetjoy",
+  "description": "Build, style and publish free website widgets on your own sites from your AI agent: the Widgetjoy skill, with its MCP server connected.",
+  "author": {
+    "name": "Widgetjoy",
+    "url": "https://widgetjoy.com"
+  },
+  "homepage": "https://widgetjoy.com/agents",
+  "repository": "https://github.com/widgetjoy/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://widgetjoy.com/privacy",
+  "termsOfServiceUrl": "https://widgetjoy.com/terms",
+  "keywords": [
+    "widgets",
+    "website",
+    "forms",
+    "popups",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://widgetjoy.com/agents"
+}

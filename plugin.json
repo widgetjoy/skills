@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "widgetjoy",
+  "version": "1.0.0",
+  "description": "Build, style and publish free website widgets on your own sites from your AI agent: the Widgetjoy skill, with its MCP server connected.",
+  "author": {
+    "name": "Widgetjoy",
+    "url": "https://widgetjoy.com"
+  },
+  "homepage": "https://widgetjoy.com/agents",
+  "repository": "https://github.com/widgetjoy/skills",
+  "license": "MIT",
+  "keywords": [
+    "widgets",
+    "website",
+    "forms",
+    "popups",
+    "mcp"
+  ]
+}
