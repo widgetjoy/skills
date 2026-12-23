@@ -1,6 +1,6 @@
 ---
 name: widgetjoy
-description: Build, change and publish widgets (Announcement Bar, Contact Form, Countdown Timer, Chat Button, Popup, Feedback Form, Newsletter Signup, Poll, FAQ, Review Us, Pricing Table) on a person's own websites through the Widgetjoy MCP server, and read the messages their forms receive. Use when the person asks to add, edit, publish, roll back, check or remove a widget on their site, or to read or tidy form messages. Needs the widgetjoy MCP server (https://widgetjoy.com/mcp) connected.
+description: Build, change and publish widgets (Announcement Bar, Contact Form, Countdown Timer, Chat Button, Age Verification, Goal Thermometer, Popup, Feedback Form, Newsletter Signup, Poll, Menu, FAQ, Review Us, Pricing Table, Testimonials) on a person's own websites through the Widgetjoy MCP server, and read the messages their forms receive. Use when the person asks to add, edit, publish, roll back, check or remove a widget on their site, or to read or tidy form messages. Needs the widgetjoy MCP server (https://widgetjoy.com/mcp) connected.
 ---
 
 # Widgetjoy

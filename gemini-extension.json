@@ -1,6 +1,6 @@
 {
   "name": "widgetjoy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build, style and publish free website widgets on your own sites from your AI agent: the Widgetjoy skill, with its MCP server connected.",
   "mcpServers": {
     "widgetjoy": {
